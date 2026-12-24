@@ -12,23 +12,23 @@
   },
   "dependencies": {
     "@vercel/analytics": "^1.4.1",
-    "next": "14.2.35",
-    "react": "^18",
-    "react-dom": "^18"
+    "next": "15.5.31",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.3.1",
     "@testing-library/jest-dom": "^6.4.6",
     "@testing-library/react": "^16.0.0",
     "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
-    "@vitejs/plugin-react": "^4.3.1",
-    "@vitest/ui": "^1.6.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitest/ui": "^4.1.12",
     "autoprefixer": "^10.0.1",
     "daisyui": "^4.6.2",
     "eslint": "^8",
-    "eslint-config-next": "14.1.0",
+    "eslint-config-next": "15.5.31",
     "jsdom": "^24.1.0",
     "msw": "^2.3.1",
     "postcss": "^8",
@@ -36,7 +36,7 @@
     "ts-node": "^10.9.2",
     "typescript": "^5",
     "undici": "^6.19.2",
-    "vite-tsconfig-paths": "^4.3.2",
-    "vitest": "^1.6.0"
+    "vite-tsconfig-paths": "^5.1.4",
+    "vitest": "^4.1.12"
   }
 }
